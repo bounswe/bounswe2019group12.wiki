@@ -5,3 +5,4 @@
 
 ## :mag: Research
 * [Favorite GitHub Repositories](https://github.com/bounswe/bounswe2019group12/wiki/Favorite-Repositories)
+* [A Quick Guide to Git](https://github.com/bounswe/bounswe2019group12/wiki/A-Quick-Quide-to-Git)

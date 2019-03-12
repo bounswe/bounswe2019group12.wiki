@@ -6,15 +6,16 @@
             * **1.1.1.2.** Basic users shall be able to sign up by providing their e-mail address, password, username, name, surname and location.
             * **1.1.1.3.** Trader users shall be able to sign up by providing their identity number and IBAN, additionally.
             * **1.1.1.4.** Users shall be able to sign up via their Google accounts.
+
             * **1.1.1.5.** E-mail addresses and usernames shall be unique.
-            * **1.1.1.6.** Passwords shall contain minimum of 8 characters, having at least one upper case letter, one lower case letter and one number.
-            * **1.1.1.7.** E-mail addresses and passwords shall be used for authentication.
+            
+            * **1.1.1.6.** E-mail addresses and passwords shall be used for authentication.
 
-              * **1.1.1.7.1.** A link shall be sent to the users' e-mail address for verification.
+              * **1.1.1.6.1.** A link shall be sent to the users' e-mail address for verification.
 
-              * **1.1.1.7.2.** Users shall be able to sign in to their accounts upon clicking the provided link.
+              * **1.1.1.6.2.** Users shall be able to sign in to their accounts upon clicking the provided link.
 
-            * **1.1.1.8.** Users shall be able to specify their location through Google Maps.
+            * **1.1.1.7.** Users shall be able to specify their location through Google Maps.
           * #### 1.1.2. Signing In
              * **1.1.2.1.** Users shall be able to sign in to their accounts by entering their e-mail address and password.
 
@@ -126,12 +127,19 @@ able to add any comment or write any article.
      * **1.5.** System shall support Turkish characters.
    
    * ### 2. Performance
-     * **2.1.** System shall be able to respond in 3 seconds.
+     * **2.1.** Response time for a request should be less than 2 seconds. 
 
-     * **2.2.** System shall be able to handle 500 requests per second.
+     * **2.2.** System shall support search requests and handle them in less than 2 seconds.
    * ### 3. Annotation
      * **3.1.** System shall support W3C Web Annotation Data Model and W3C
 Web Annotation Protocol so that the contents can be annotated by users.
    * ### 4. Security
      * **4.1.** System shall prevent any unauthorized access to data by encoding it.
-   * ### 5. 
+      
+     * **4.2.** Passwords shall contain minimum of 8 characters, having at least one upper case letter, one lower case letter and one number.
+
+     * **4.3.** System shall store passwords in database using encryption.
+
+     * **4.4.** System shall check user queries against SQL injection attacks.
+   * ### 5. Privacy
+     * **5.1.** System shall ask for permission of users on sharing their own private data via a privacy policy agreement.

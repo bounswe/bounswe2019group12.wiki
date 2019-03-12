@@ -134,4 +134,4 @@ able to add any comment or write any article.
 Web Annotation Protocol so that the contents can be annotated by users.
    * ### 4. Security
      * **4.1.** System shall prevent any unauthorized access to data by encoding it.
-   * ### 5. Security
+   * ### 5. 

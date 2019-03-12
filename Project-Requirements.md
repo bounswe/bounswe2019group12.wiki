@@ -1,3 +1,42 @@
+# Glossary
+
+ **Annotation:** A  metadatum attached to a data in order to explain what the data is about.
+
+ **Article:** Documents which are shared by users explaining their opinion about a particular subject.
+
+ **Basic user:** A user in system who can follow other users, chase certain events, read and comment on articles and trace their favorite commodities.
+
+ **Comment:** User's idea about a certain article or a trading equipment.
+
+ **Downvoting:** An action taken in order to show that a certain article is disliked by the user.
+
+ **Economic Event:** An event which has an impact on economy.
+
+ **Follow:**  An action taken by the user in order to see all of another user's posts in their own content feed.
+ 
+ **Guest:** A user that is unregistered to the system.
+
+ **Moving Averages:** Mean of time series data (observations equally spaced in time) from several consecutive periods.
+ 
+ **Password:** A string of characters that allows access to an user account.
+
+ **Prediction Success Rate:** A rate on user's profile page that shows what percent of user's predictions were successful.
+ 
+ **Previous Close:** Price of a stock or market index was when the market closed.
+
+ **Semantic Search:** A searching technique in a which a search query aims to not only find keywords, but to determine the intent and contextual meaning of the the words a person is using for a search.
+
+ **Trading Equipment:** Trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
+
+ **Trading User:** A user who has all the privileges of a basic user and also investment privileges.
+
+ **Upvoting:** An action taken in order to show that a certain article is liked by the user.
+ 
+ **Username:** An identity created by the user of an account in order to distinguish himself from other users.
+
+***
+ 
+# Requirements
 ## A. Functional Requirements
    * ### 1. User Requirements
        * #### 1.1. Registered User Requirements

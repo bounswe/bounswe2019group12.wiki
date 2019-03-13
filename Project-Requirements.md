@@ -66,7 +66,7 @@
 
              * **1.1.3.3.** Users shall be able to comment on trading equipment and other users' articles.
 
-             * **1.1.3.4.** Users shall be able to rate other user's articles in terms of upvoting and downvoting.
+             * **1.1.3.4.** Users shall be able to rate other user's articles and comments in terms of upvoting and downvoting.
 
              * **1.1.3.5.** Users shall be able to set alerts for different levels of trading equipment.
 

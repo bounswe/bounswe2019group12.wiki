@@ -2,6 +2,14 @@
 
 You can find all the details regarding our trading platform project. We will be updating this page regularly, so keep coming back for more.
 
-### Research
+### :memo: Project
+* [Project Description](https://github.com/bounswe/bounswe2019group12/wiki/Project-Description)
+* [Project Requirements](https://github.com/bounswe/bounswe2019group12/wiki/Project-Requirements)
+
+### :busts_in_silhouette: Group Members
+
+* [İsmail Levent Baş](https://github.com/bounswe/bounswe2019group12/wiki/%C4%B0smail-Levent-Ba%C5%9F) (_Communicator_)
+
+### :mag: Research
 * [GitHub Repositories](https://github.com/bounswe/bounswe2019group12/wiki/Favorite-Repositories)
 * [A Very Brief Guide to Git](https://github.com/bounswe/bounswe2019group12/wiki/A-Quick-Quide-to-Git)

@@ -31,8 +31,7 @@
  **Trading User:** A user who has all the privileges of a basic user and also investment privileges.
 
  **Upvoting:** An action taken in order to show that a certain article is liked by the user.
- 
- **Username:** An identity created by the user of an account in order to distinguish himself from other users.
+
 
 ***
  
@@ -42,11 +41,11 @@
        * #### 1.1. Registered User Requirements
           * #### 1.1.1. Signing Up
             * **1.1.1.1.** Users shall be able to choose between basic user and trader user while signing up.
-            * **1.1.1.2.** Basic users shall be able to sign up by providing their e-mail address, password, username, name, surname and location.
+            * **1.1.1.2.** Basic users shall be able to sign up by providing their e-mail address, password, name, surname and location.
             * **1.1.1.3.** Trader users shall be able to sign up by providing their identity number and IBAN, additionally.
             * **1.1.1.4.** Users shall be able to sign up via their Google accounts.
 
-            * **1.1.1.5.** E-mail addresses and usernames shall be unique.
+            * **1.1.1.5.** E-mail addresses shall be unique.
             
             * **1.1.1.6.** E-mail addresses and passwords shall be used for authentication.
 

@@ -61,7 +61,7 @@
            * #### 1.1.3. User Interactions
              * **1.1.3.1.** Users shall be able to follow other users and trading equipment of their liking.
 
-             * **1.1.3.2.** Users shall be able to share articles regarding a subject they choose.
+             * **1.1.3.2.** Users shall be able to read and share articles regarding a subject they choose.
 
              * **1.1.3.3.** Users shall be able to comment on trading equipment and other users' articles.
 
@@ -127,7 +127,7 @@ able to add any comment or write any article.
 
    * ### 2. System Requirements
       * #### 2.1. Searching Requirements
-         * **2.1.1** System shall provide searching functionality for users to search for other users, trading equipment and economic events.
+         * **2.1.1.** System shall provide searching functionality for users to search for other users, trading equipment, economic events and articles.
 
          * **2.1.2.** Searching functionality shall consider all the information available in user profiles and trading equipment.
 

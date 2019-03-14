@@ -23,7 +23,7 @@ Pamir is a very ambitious young man who has just started working for his dream c
 5. He takes a tour in the platform and checks out certain sections in the system.
 6. According to what he selected in the welcoming page, popular articles and users and trading equipment is seen in his homepage.
 7. He scrolls down the homepage.
-8. He opens his profile and clicks "My Portfolio" and "Events" sections.
+8. He opens his profile and clicks "My Portfolios" and "Events" sections.
 9. He clicks an event in the event section of his profile.
 10. He reads the event details and decides to create an alert for that event.
 11. He decides to write his first article and clicks the article section in his profile.
@@ -64,7 +64,7 @@ Serpil is a housewife living with her husband in Istanbul. She is happy with bei
 ## Scenario
 1. Serpil goes to the settings section.
 3. She makes her profile private.
-4. She clicks "Become a Trading user" button.
+4. She clicks "Change" to change her user type.
 5. She is directed to a page where she can upgrade to a trading user.
 6. She opens her profile.
 6. She clicks "My investments" section in her profile.

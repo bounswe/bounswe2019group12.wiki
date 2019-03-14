@@ -30,17 +30,17 @@ Pamir is a very ambitious young man who has just started working for his dream c
 12. He writes and shares the article.
 
 ## Acceptance Criteria
-* As a guest user, he can sign up. (1.1.1.2.)
-* As a basic user, he has a profile page. (1.1.4.)
-* As a basic user, he has a portfolio. (1.1.4.1.)
-* As a basic user, he has a profit/loss section. (1.1.4.2.)
-* As a basic user, he has an event section. (1.1.4.3.)
-* As a basic user, he has his prediction success rate shown in his profile. (1.1.4.7.)
-* As a basic user, he has an article section. (1.1.4.8.)
-* As a basic user, he has followings and followers sections. (1.1.4.9.)
-* As a basic user, he has a notification section. (1.1.4.10.)
-* As a basic user he can set alerts for economic events. (1.1.3.5.)
-* As a basic user he can write and share an article. (1.1.4.8.)
+* 1.1.1.2. Basic users shall be able to sign up by providing their e-mail address, password, name, surname and location.
+* 1.1.4. User Profiles
+* 1.1.4.1. Users shall have at least one portfolio in their profile.
+* 1.1.4.2. Users shall have a profit/loss section in their profile.
+* 1.1.4.3. Users shall have an event section in their profile.
+* 1.1.4.7. Users shall have their prediction success rate in their profile and it will be visible to all of the users regardless of their privacy status.
+* 1.1.4.8. Users shall have an article section where they can create and share articles.
+* 1.1.4.9. Users shall have followings and followers sections in their profile.
+* 1.1.4.10. Users shall have a notification section in their profile.
+* 1.1.3.5. Users shall be able to set alerts for different levels of trading equipment and economic events.
+* 1.1.4.8. Users shall have an article section where they can create and share articles.
 
 # Persona 2
 ## Serpil Çakmakçı - Basic User
@@ -71,16 +71,38 @@ Serpil is a housewife living with her husband in Istanbul. She is happy with bei
 7. She makes an investment.
 
 ## Acceptance Criteria
+* 1.1.4.6. Users shall have profiles which are either public or private to the other users.
+* 1.1.4.5. Basic users shall be able to upgrade to a trading user.
+* 1.1.4. User Profiles
+* 1.1.4.4. Trading users shall have an investment section in their profile.
+* 1.1.4.4.1. Trading users shall be able to invest on any trading equipment, make a buy order for a specified rate and set stop/loss limits.
 
 # Persona 3
-
 ## Nevin Kuru - Basic User
 
+Nevin is a young independent woman who is living alone in Istanbul. She is a software engineer and 27 years old. She is a huge fan of tradeMe and has been the platform ever since it was built. She is a basic user and she intends on staying like one because she is more likely interested in articles that the users share. She loves reading them and learning new approaches and ideas. Lately, she has saved up some money and she has been thinking about whether to invest on dollar or not.
+
 ## Persona
+* Software Engineer
+* 27 years old
+* Active user of tradeMe
+* Loves reading articles about trading equipment
 
 ## Preconditions
+* Nevin is already registered to tradeMe as a basic user.
+* She launches the application.
+* She logs in to her account.
+* She is greeted with her homepage.
 
 ## Scenario
+1. Nevin goes to the search section of the application.
+2. She enters "Dollar" in the search bar.
+3. She sees relevant query results about the word "Dollar".
+4. She clicks an article that she is interested in. 
+5. She reads the full article.
 
 ## Acceptance Criteria
-
+* 2.1.1. System shall provide searching functionality for users to search for other users, trading equipment, economic events and articles.
+* 2.1.2. Searching functionality shall consider all the information available in user profiles and trading equipment.
+* 2.1.3. System shall allow semantic search which will try to show semantically similar search results based on the context information provided in the semantic tags.
+* 1.1.3.2. Users shall be able to read and share articles regarding a subject they choose.

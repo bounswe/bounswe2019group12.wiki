@@ -40,9 +40,9 @@
    * ### 1. User Requirements
        * #### 1.1. Registered User Requirements
           * #### 1.1.1. Signing Up
-            * **1.1.1.1.** Users shall be able to choose between basic user and trader user while signing up.
+            * **1.1.1.1.** Users shall be able to choose between basic user and trading user while signing up.
             * **1.1.1.2.** Basic users shall be able to sign up by providing their e-mail address, password, name, surname and location.
-            * **1.1.1.3.** Trader users shall be able to sign up by providing their identity number and IBAN, additionally.
+            * **1.1.1.3.** Trading users shall be able to sign up by providing their identity number and IBAN, additionally.
             * **1.1.1.4.** Users shall be able to sign up via their Google accounts.
 
             * **1.1.1.5.** E-mail addresses shall be unique.

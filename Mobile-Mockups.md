@@ -20,7 +20,7 @@
 
 ![trading user](https://github.com/bounswe/bounswe2019group12/blob/master/resources/mockups/mobile_mockups_1/trading_user.png)
 
-![after trading 1](https://github.com/bounswe/bounswe2019group12/blob/master/resources/mockups/mobile_mockups_1/after_trading_1.png)
+![after trading 1](https://github.com/bounswe/bounswe2019group12/blob/master/resources/mockups/mobile_mockups_1/after_trading1.png)
 
 * She becomes a trading user.
 

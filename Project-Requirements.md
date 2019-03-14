@@ -20,7 +20,7 @@
  
  **Password:** A string of characters that allows access to an user account.
 
- **Prediction Success Rate:** A rate on user's profile page that shows what percent of user's predictions were successful.
+ **Prediction Success Rate (PRS):** A rate on user's profile page that shows what percent of user's predictions were successful.
  
  **Previous Close:** Price of a stock or market index was when the market closed.
 

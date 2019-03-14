@@ -106,8 +106,15 @@
 
                * **1.1.4.7.** Users shall have their prediction success rate in their profile and it will be visible to all of the users regardless of their privacy status.
 
-               * **1.1.4.8.** Users shall have the articles they have shared in their profile.
+               * **1.1.4.8.** Users shall have an article section where they can create and share articles.
 
+               * **1.1.4.9.** Users shall have followings and followers sections in their profile.
+
+               * **1.1.4.10.** Users shall have a notification section in their profile.
+
+                 * **1.1.4.10.1.** Created alerts for events shall be displayed in notification section.
+
+                 * **1.1.4.10.2.** When another user rates or comments on an article the user wrote, the user shall be notified and shall be able to see the notification in the notification section. 
        * #### 1.2. Unregistered User Requirements
 
          * **1.2.1.** Guest users shall not be able to have a profile page.

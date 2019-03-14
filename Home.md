@@ -5,6 +5,9 @@ You can find all the details regarding our trading platform project. We will be 
 ### :memo: Project
 * [Project Description](https://github.com/bounswe/bounswe2019group12/wiki/Project-Description)
 * [Project Requirements](https://github.com/bounswe/bounswe2019group12/wiki/Project-Requirements)
+* [User Personas and Scenarios](https://github.com/bounswe/bounswe2019group12/wiki/User-Personas-&-Scenarios)
+* [Web Mockups](https://github.com/bounswe/bounswe2019group12/wiki/Web-Mockups)
+* [Mobile Mockups](https://github.com/bounswe/bounswe2019group12/wiki/Mobile-Mockups)
 
 ### :busts_in_silhouette: Group Members
 

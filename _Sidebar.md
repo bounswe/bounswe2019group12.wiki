@@ -4,6 +4,8 @@
 * [Project Description](https://github.com/bounswe/bounswe2019group12/wiki/Project-Description)
 * [Project Requirements](https://github.com/bounswe/bounswe2019group12/wiki/Project-Requirements)
 * [User Personas and Scenarios](https://github.com/bounswe/bounswe2019group12/wiki/User-Personas-&-Scenarios)
+* [Web Mockups](https://github.com/bounswe/bounswe2019group12/wiki/Web-Mockups)
+* [Mobile Mockups](https://github.com/bounswe/bounswe2019group12/wiki/Mobile-Mockups)
 
 ## :busts_in_silhouette: Group Members
 * [İsmail Levent Baş (_Communicator_)](https://github.com/bounswe/bounswe2019group12/wiki/%C4%B0smail-Levent-Ba%C5%9F)

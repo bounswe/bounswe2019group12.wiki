@@ -27,7 +27,7 @@
 
 ![my portfolios](https://github.com/bounswe/bounswe2019group12/blob/master/resources/mockups/web-mockups/my_portfolio.png)
 
-* He click the "Events" section in his profile and clicks an event he is interested in.
+* He clicks the "Events" section in his profile and clicks an event he is interested in.
 
 ![events](https://github.com/bounswe/bounswe2019group12/blob/master/resources/mockups/web-mockups/events_section.png)
    

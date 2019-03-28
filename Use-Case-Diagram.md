@@ -1,1 +1,1 @@
-![](https://github.com/bounswe/bounswe2019group12/blob/master/resources/diagrams/use%20case%20diagram/Blank%20Flowchart(1).png)
+![](https://github.com/bounswe/bounswe2019group12/blob/master/resources/use%20case%20diagram/Use%20Case%20Diagram%20.png)

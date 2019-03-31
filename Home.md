@@ -8,6 +8,9 @@ You can find all the details regarding our trading platform project. We will be 
 * [User Personas and Scenarios](https://github.com/bounswe/bounswe2019group12/wiki/User-Personas-&-Scenarios)
 * [Web Mockups](https://github.com/bounswe/bounswe2019group12/wiki/Web-Mockups)
 * [Mobile Mockups](https://github.com/bounswe/bounswe2019group12/wiki/Mobile-Mockups)
+* Diagrams
+  * [Use Case Diagram](https://github.com/bounswe/bounswe2019group12/wiki/Use-Case-Diagram)
+  * [Class Diagram](https://github.com/bounswe/bounswe2019group12/wiki/Class-Diagram/_edit)
 
 ### :busts_in_silhouette: Group Members
 

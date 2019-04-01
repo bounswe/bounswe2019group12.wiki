@@ -11,6 +11,7 @@ You can find all the details regarding our trading platform project. We will be 
 * Diagrams
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group12/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group12/wiki/Class-Diagram/_edit)
+  * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group12/wiki/Sequence-Diagrams)
 
 ### :busts_in_silhouette: Group Members
 

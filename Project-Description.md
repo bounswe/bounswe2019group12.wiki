@@ -1,1 +1,1 @@
- #### You can reach our project description for detail, [_here_](https://github.com/bounswe/bounswe2019group12/blob/master/resources/CMPE352_Spring20182019_TradersPlatform.pdf).
+ #### You can reach our project description for further detail, [_here_](https://github.com/bounswe/bounswe2019group12/blob/master/resources/CMPE352_Spring20182019_TradersPlatform.pdf).

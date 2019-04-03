@@ -8,7 +8,7 @@
 * [Mobile Mockups](https://github.com/bounswe/bounswe2019group12/wiki/Mobile-Mockups)
 * Diagrams
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group12/wiki/Use-Case-Diagram)
-  * [Class Diagram](https://github.com/bounswe/bounswe2019group12/wiki/Class-Diagram/_edit)
+  * [Class Diagram](https://github.com/bounswe/bounswe2019group12/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group12/wiki/Sequence-Diagrams)
 
 ## :busts_in_silhouette: Group Members
